@@ -1,0 +1,20 @@
+# Sarvam API Feedback Notes
+
+## Dashboard & Onboarding
+-
+
+## STT API
+-
+The documentation contains both streaming and batch APIs, but the streaming examples appear more prominently. First-time developers may benefit from a clearer recommendation on when to use batch vs streaming APIs.
+- The official Python SDK significantly simplifies integration compared to raw REST requests. Highlighting SDK-first examples earlier in the docs could improve onboarding for beginners.
+- The Python SDK integration experience was significantly smoother than manually working with REST endpoints.
+- SDK-based examples were easier to understand and faster to prototype with.
+## TTS API
+-
+
+## Chat API
+- The Chat API felt significantly easier to integrate compared to STT.
+- The OpenAI-style messages structure made the API intuitive for developers already familiar with modern LLM APIs.
+- The SDK examples were concise and beginner-friendly.
+## Ideas for Future Integrations
+-
