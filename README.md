@@ -8,6 +8,11 @@ The goal was to explore how voice interfaces can make AI more accessible and nat
 
 ---
 
+## 🌐 Live Demo
+
+[Try GaonSathi AI Live](https://naina-modi123-gaonsathi-ai-app-ppykyq.streamlit.app/)
+
+
 ## ✨ Features
 
 - 🎙️ Hindi/Hinglish voice input
