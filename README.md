@@ -47,5 +47,5 @@ Used for generating natural Hindi voice responses.
 Clone the repository:
 
 ```bash
-git clone <your-repo-link>
+git clone <https://github.com/naina-modi123/gaonsathi-ai>
 cd gaonsathi-ai
